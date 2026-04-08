@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="FinFin Mind - Ứng dụng giúp trẻ phát triển tư duy phản biện thông qua trò chơi tương tác và hệ thống theo dõi tiến bộ dành cho phụ huynh."
+    />
+    <title>FinFin Mind | Tư duy phản biện cho thiếu nhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="FinFin Mind home">
+          <span class="brand-mark">FF</span>
+          <span class="brand-text">
+            <strong>FinFin Mind</strong>
+            <small>Playful critical thinking for kids</small>
+          </span>
+        </a>
+
+        <nav class="nav">
+          <a href="#overview">Tổng quan</a>
+          <a href="#games">Trò chơi</a>
+          <a href="#levels">5 cấp độ</a>
+          <a href="#parents">Phụ huynh</a>
+        </nav>
+
+        <a class="solid-button" href="#cta">Xem bản giới thiệu</a>
+      </header>
+
+      <main id="top">
+        <section class="hero section">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">FinFin Mind</p>
+            <h1>
+              Chơi vui mỗi ngày,
+              <span>lớn dần tư duy phản biện.</span>
+            </h1>
+            <p class="hero-text">
+              FinFin Mind là ứng dụng giúp trẻ phát triển tư duy phản biện thông qua hệ
+              thống trò chơi tương tác sinh động. Nền tảng tích hợp chặt chẽ hai phân hệ
+              dành cho trẻ và phụ huynh, giúp hành trình học vừa thú vị vừa dễ theo dõi.
+            </p>
+            <p class="hero-subtext">
+              Tiến bộ được thể hiện trực quan theo thang đo 5 cấp độ rõ ràng, thân thiện
+              với trẻ nhỏ và đủ khoa học để phụ huynh yên tâm đồng hành.
+            </p>
+
+            <div class="sticker-row">
+              <span class="sticker sticker-yellow">Nhiệm vụ ngắn, dễ bắt đầu</span>
+              <span class="sticker sticker-blue">Học bằng câu hỏi thay vì học thuộc</span>
+              <span class="sticker sticker-pink">Phụ huynh xem tiến bộ nhanh</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="solid-button large" href="#games">Khám phá trò chơi</a>
+              <a class="ghost-button large" href="#parents">Xem góc nhìn phụ huynh</a>
+            </div>
+
+            <div class="metrics-grid">
+              <article class="metric-card">
+                <strong data-counter="5">0</strong>
+                <span>Cấp độ phát triển</span>
+              </article>
+              <article class="metric-card">
+                <strong data-counter="2">0</strong>
+                <span>Phân hệ đồng hành</span>
+              </article>
+              <article class="metric-card">
+                <strong data-counter="1">0</strong>
+                <span>Bảng theo dõi trực quan</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="preview-shell">
+              <div class="speech-bubble">
+                Xin chào. Mỗi màn chơi đều giúp con nhìn kỹ hơn, hỏi tốt hơn và giải thích
+                rõ hơn.
+              </div>
+
+              <div class="switcher" role="tablist" aria-label="Xem trước ứng dụng">
+                <button class="switch-chip is-active" type="button" data-role="child">
+                  Chế độ Bé
+                </button>
+                <button class="switch-chip" type="button" data-role="parent">
+                  Chế độ Phụ huynh
+                </button>
+              </div>
+
+              <div class="preview-panel is-active" data-panel="child">
+                <div class="bubble-row" aria-hidden="true">
+                  <span class="bubble blue"></span>
+                  <span class="bubble yellow"></span>
+                  <span class="bubble pink"></span>
+                </div>
+
+                <article class="play-card hero-stage">
+                  <p class="stage-tag">Nhiệm vụ hôm nay</p>
+                  <h2>Chọn câu trả lời hợp lý nhất</h2>
+                  <p>
+                    Khi có hai ý kiến khác nhau, con sẽ làm gì để biết ý nào đáng tin hơn?
+                  </p>
+
+                  <div class="choice-list">
+                    <div class="choice-card">Lắng nghe cả hai ý kiến</div>
+                    <div class="choice-card">So sánh lý do của từng ý</div>
+                    <div class="choice-card">Chọn theo cảm tính</div>
+                  </div>
+
+                  <div class="stage-footer">
+                    <span class="badge-soft">+10 điểm tư duy</span>
+                    <span class="badge-soft warm">Level 3 đang mở</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="preview-panel" data-panel="parent">
+                <article class="play-card dashboard-stage">
+                  <div class="stage-headline">
+                    <div>
+                      <p class="stage-tag">Bảng theo dõi phụ huynh</p>
+                      <h2>Báo cáo tiến bộ tuần này</h2>
+                    </div>
+                    <span class="badge-soft green">Ổn định</span>
+                  </div>
+
+                  <div class="mini-report">
+                    <div>
+                      <span>Tư duy so sánh</span>
+                      <strong>4/5</strong>
+                    </div>
+                    <div>
+                      <span>Đặt câu hỏi</span>
+                      <strong>3/5</strong>
+                    </div>
+                    <div>
+                      <span>Giải thích lý do</span>
+                      <strong>4/5</strong>
+                    </div>
+                  </div>
+
+                  <div class="level-ladder">
+                    <span class="ladder-step is-done">1</span>
+                    <span class="ladder-step is-done">2</span>
+                    <span class="ladder-step is-done">3</span>
+                    <span class="ladder-step is-current">4</span>
+                    <span class="ladder-step">5</span>
+                  </div>
+
+                  <p class="dashboard-note">
+                    Con đang tiến bộ tốt ở nhóm kỹ năng so sánh thông tin. Gợi ý tuần tới:
+                    ưu tiên các trò chơi về lập luận và giải thích nguyên nhân.
+                  </p>
+                </article>
+              </div>
+
+              <div class="mascot-row">
+                <article class="mascot-card tilt-left">
+                  <div class="mascot mascot-orange">
+                    <span class="mascot-eye left"></span>
+                    <span class="mascot-eye right"></span>
+                    <span class="mascot-mouth"></span>
+                  </div>
+                  <div>
+                    <strong>Fin</strong>
+                    <p>Rủ bé đặt câu hỏi và quan sát kỹ hơn.</p>
+                  </div>
+                </article>
+
+                <article class="mascot-card tilt-right">
+                  <div class="mascot mascot-blue">
+                    <span class="mascot-eye left"></span>
+                    <span class="mascot-eye right"></span>
+                    <span class="mascot-mouth"></span>
+                  </div>
+                  <div>
+                    <strong>Mindy</strong>
+                    <p>Khích lệ bé giải thích vì sao mình chọn.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section buddies-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Những người bạn đồng hành</p>
+            <h2>Cá heo, rùa biển và sao biển cùng bé học mỗi ngày.</h2>
+            <p>
+              Tôi thêm một lớp minh hoạ vui mắt để giao diện mang cảm giác gần với ứng
+              dụng thiếu nhi hơn. Các nhân vật này có thể đóng vai trò mascot dẫn dắt trẻ
+              qua từng nhiệm vụ và tạo cảm giác thân quen khi quay lại học.
+            </p>
+          </div>
+
+          <div class="buddy-grid">
+            <article class="buddy-card dolphin-card reveal tilt-left">
+              <div class="buddy-illustration">
+                <svg class="buddy-svg" viewBox="0 0 220 180" aria-hidden="true">
+                  <circle class="bubble-soft" cx="175" cy="38" r="9"></circle>
+                  <circle class="bubble-soft" cx="190" cy="56" r="5"></circle>
+                  <path
+                    class="wave-line"
+                    d="M26 132c14 0 14-10 28-10s14 10 28 10 14-10 28-10 14 10 28 10 14-10 28-10 14 10 28 10"
+                  ></path>
+                  <path
+                    class="dolphin-body"
+                    d="M34 104c16-29 48-49 84-50 30-1 58 11 74 28-13-2-23 2-30 11 12 4 20 13 24 23-12-4-24-4-33 1-10 5-16 17-28 23-22 12-54 11-84-4l14-14-20-8 7-10 14 4Z"
+                  ></path>
+                  <path
+                    class="dolphin-fin"
+                    d="M112 63l16-24 8 24M102 95l-24-16 8 24"
+                  ></path>
+                  <circle class="buddy-eye" cx="129" cy="86" r="4"></circle>
+                  <circle class="buddy-blush" cx="138" cy="96" r="6"></circle>
+                  <path class="buddy-smile" d="M134 92c4 5 10 5 14 0"></path>
+                </svg>
+              </div>
+              <h3>Cá heo Fin</h3>
+              <p>
+                Một người bạn nhanh nhẹn, đại diện cho kỹ năng quan sát và so sánh thông
+                tin trước khi đưa ra lựa chọn.
+              </p>
+            </article>
+
+            <article class="buddy-card turtle-card reveal tilt-right">
+              <div class="buddy-illustration">
+                <svg class="buddy-svg" viewBox="0 0 220 180" aria-hidden="true">
+                  <path
+                    class="wave-line"
+                    d="M22 42c10 0 10-7 20-7s10 7 20 7 10-7 20-7 10 7 20 7 10-7 20-7 10 7 20 7"
+                  ></path>
+                  <ellipse class="turtle-shell" cx="108" cy="100" rx="48" ry="38"></ellipse>
+                  <ellipse class="turtle-shell-mark" cx="108" cy="100" rx="28" ry="20"></ellipse>
+                  <ellipse class="turtle-shell-mark small" cx="90" cy="88" rx="11" ry="9"></ellipse>
+                  <ellipse class="turtle-shell-mark small" cx="126" cy="88" rx="11" ry="9"></ellipse>
+                  <ellipse class="turtle-shell-mark small" cx="108" cy="116" rx="12" ry="9"></ellipse>
+                  <circle class="turtle-head" cx="166" cy="96" r="24"></circle>
+                  <ellipse class="turtle-flipper" cx="66" cy="98" rx="14" ry="20"></ellipse>
+                  <ellipse class="turtle-flipper" cx="108" cy="146" rx="16" ry="10"></ellipse>
+                  <ellipse class="turtle-flipper" cx="104" cy="54" rx="16" ry="10"></ellipse>
+                  <ellipse class="turtle-flipper" cx="146" cy="136" rx="13" ry="10"></ellipse>
+                  <circle class="buddy-eye" cx="173" cy="92" r="4"></circle>
+                  <circle class="buddy-blush" cx="181" cy="101" r="6"></circle>
+                  <path class="buddy-smile" d="M170 100c4 4 9 4 12 0"></path>
+                </svg>
+              </div>
+              <h3>Rùa Momo</h3>
+              <p>
+                Momo tượng trưng cho nhịp học chậm mà chắc, giúp bé kiên nhẫn suy nghĩ và
+                giải thích từng bước rõ ràng hơn.
+              </p>
+            </article>
+
+            <article class="buddy-card star-card reveal tilt-left">
+              <div class="buddy-illustration">
+                <svg class="buddy-svg" viewBox="0 0 220 180" aria-hidden="true">
+                  <circle class="bubble-soft" cx="42" cy="42" r="7"></circle>
+                  <circle class="bubble-soft" cx="58" cy="58" r="4"></circle>
+                  <path
+                    class="star-body"
+                    d="M109 34c12 16 13 30 30 34 18 4 32-4 45 6-10 17-23 21-25 39-2 17 7 31-2 45-18-5-27-16-45-12-18 4-28 15-46 12-8-15 1-29-1-46-3-16-16-22-24-37 14-10 27-1 44-6 18-6 22-21 24-35Z"
+                  ></path>
+                  <circle class="buddy-eye" cx="95" cy="89" r="5"></circle>
+                  <circle class="buddy-eye" cx="124" cy="89" r="5"></circle>
+                  <circle class="buddy-blush" cx="81" cy="102" r="7"></circle>
+                  <circle class="buddy-blush" cx="138" cy="102" r="7"></circle>
+                  <path class="buddy-smile" d="M96 111c8 8 18 8 27 0"></path>
+                </svg>
+              </div>
+              <h3>Sao Bibi</h3>
+              <p>
+                Bibi là “huy hiệu sống”, nhắc bé rằng mỗi câu hỏi tốt và mỗi lần suy nghĩ
+                kỹ đều là một bước tiến đáng tự hào.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="overview">
+          <div class="section-heading">
+            <p class="eyebrow">Một nền tảng, hai góc nhìn</p>
+            <h2>Thiết kế đủ vui cho trẻ, đủ rõ ràng cho phụ huynh.</h2>
+            <p>
+              Giao diện không còn mang cảm giác công cụ khô cứng. Thay vào đó là một
+              không gian học tập sáng sủa, nhiều hình khối mềm, nhịp điệu vui tươi và các
+              khối thông tin được viết lại theo ngôn ngữ phù hợp với gia đình.
+            </p>
+          </div>
+
+          <div class="split-grid">
+            <article class="split-card child-card">
+              <span class="card-label">Dành cho trẻ</span>
+              <h3>Học qua trò chơi ngắn, dễ hiểu và đầy khích lệ</h3>
+              <p>
+                Mỗi màn chơi là một tình huống gần gũi, giúp trẻ luyện quan sát, đặt câu
+                hỏi, so sánh thông tin và đưa ra lý do thay vì chỉ chọn đáp án.
+              </p>
+              <ul class="bullet-list">
+                <li>Nhiệm vụ ngắn, nhịp độ nhanh, không gây chán.</li>
+                <li>Phản hồi tức thì bằng màu sắc, điểm thưởng và mở khóa cấp độ.</li>
+                <li>Ngôn ngữ thân thiện, trực quan, phù hợp với thiếu nhi.</li>
+              </ul>
+            </article>
+
+            <article class="split-card parent-card">
+              <span class="card-label">Dành cho phụ huynh</span>
+              <h3>Theo dõi tiến bộ bằng thang đo 5 cấp độ rõ ràng</h3>
+              <p>
+                Phụ huynh không chỉ thấy điểm số, mà còn hiểu con đang mạnh ở kỹ năng nào,
+                cần được hỗ trợ ở đâu và nên chơi gì tiếp theo.
+              </p>
+              <ul class="bullet-list">
+                <li>Báo cáo tuần trực quan, dễ đọc ngay cả trên điện thoại.</li>
+                <li>Phân tích theo kỹ năng thay vì chỉ tổng điểm.</li>
+                <li>Gợi ý hoạt động tiếp theo để phụ huynh đồng hành hiệu quả hơn.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="games">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Hệ thống trò chơi</p>
+            <h2>Mỗi trò chơi chạm vào một lát cắt của tư duy phản biện.</h2>
+          </div>
+
+          <div class="games-grid">
+            <article class="game-card reveal tone-blue">
+              <span class="game-pill">Quan sát</span>
+              <h3>Tìm manh mối</h3>
+              <p>
+                Trẻ học cách nhìn kỹ chi tiết, nhận diện điều quan trọng và tách tín hiệu
+                khỏi yếu tố gây nhiễu.
+              </p>
+            </article>
+
+            <article class="game-card reveal tone-yellow">
+              <span class="game-pill">So sánh</span>
+              <h3>Ý nào hợp lý hơn?</h3>
+              <p>
+                Hai quan điểm được đặt cạnh nhau để trẻ học cách cân nhắc lý do, bằng
+                chứng và mức độ thuyết phục.
+              </p>
+            </article>
+
+            <article class="game-card reveal tone-pink">
+              <span class="game-pill">Lập luận</span>
+              <h3>Sắp xếp ý tưởng</h3>
+              <p>
+                Trẻ kéo thả các ý để tạo thành một lập luận hoàn chỉnh, từ nguyên nhân đến
+                kết luận.
+              </p>
+            </article>
+
+            <article class="game-card reveal tone-green">
+              <span class="game-pill">Tình huống</span>
+              <h3>Nếu là con thì sao?</h3>
+              <p>
+                Các kịch bản gần gũi giúp trẻ thực hành đưa ra quyết định và giải thích vì
+                sao mình chọn như vậy.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section rewards-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Phần thưởng kiểu game</p>
+            <h2>Học xong là có sticker, sao thưởng và cảm giác được công nhận.</h2>
+            <p>
+              Trẻ cần thấy tiến bộ bằng những tín hiệu gần gũi. Vì vậy phần thưởng không
+              chỉ để vui mắt, mà còn giúp hành trình học có nhịp điệu và động lực rõ hơn.
+            </p>
+          </div>
+
+          <div class="reward-grid">
+            <article class="reward-card reveal tilt-left">
+              <div class="reward-icon reward-icon-yellow">STAR</div>
+              <h3>Sao suy luận</h3>
+              <p>Nhận khi con giải thích được vì sao mình chọn đáp án đó.</p>
+            </article>
+
+            <article class="reward-card reveal tilt-right">
+              <div class="reward-icon reward-icon-blue">LOOK</div>
+              <h3>Huy hiệu quan sát</h3>
+              <p>Thưởng cho các màn chơi yêu cầu chú ý chi tiết và so sánh tín hiệu.</p>
+            </article>
+
+            <article class="reward-card reveal tilt-left">
+              <div class="reward-icon reward-icon-pink">NEXT</div>
+              <h3>Vé mở màn mới</h3>
+              <p>Mỗi chuỗi hoàn thành sẽ mở ra thử thách tiếp theo ở cấp độ cao hơn.</p>
+            </article>
+
+            <article class="reward-card reveal tilt-right">
+              <div class="reward-icon reward-icon-green">TEAM</div>
+              <h3>Sticker đồng hành</h3>
+              <p>Phụ huynh có thể nhìn thấy thành tích và cùng bé ăn mừng mỗi tuần.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section levels-section" id="levels">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Thang đo phát triển</p>
+            <h2>5 cấp độ rõ ràng để trẻ thấy mình đang lớn lên từng bước.</h2>
+          </div>
+
+          <div class="level-track reveal" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="levels-grid">
+            <article class="level-card reveal">
+              <span class="level-number">01</span>
+              <h3>Khám phá</h3>
+              <p>Nhận biết câu hỏi, làm quen với việc quan sát và nghe nhiều phía.</p>
+            </article>
+            <article class="level-card reveal">
+              <span class="level-number">02</span>
+              <h3>Nhận biết</h3>
+              <p>Phân biệt thông tin đúng sai đơn giản và thấy được các dấu hiệu quan trọng.</p>
+            </article>
+            <article class="level-card reveal">
+              <span class="level-number">03</span>
+              <h3>Lý giải</h3>
+              <p>Biết nêu lý do cho lựa chọn của mình bằng câu từ ngắn gọn, rõ ràng.</p>
+            </article>
+            <article class="level-card reveal">
+              <span class="level-number">04</span>
+              <h3>Đối chiếu</h3>
+              <p>So sánh hai ý kiến, hai nguồn thông tin và cân nhắc điều hợp lý hơn.</p>
+            </article>
+            <article class="level-card reveal">
+              <span class="level-number">05</span>
+              <h3>Tự tin phản biện</h3>
+              <p>Biết đặt câu hỏi ngược lại, bảo vệ ý kiến và điều chỉnh khi có lý do tốt hơn.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section parents-section" id="parents">
+          <div class="parent-layout">
+            <div class="parent-copy reveal">
+              <p class="eyebrow">Phân hệ phụ huynh</p>
+              <h2>Không chỉ xem điểm, mà hiểu cách con đang tư duy.</h2>
+              <p>
+                Đây là phần làm cho sản phẩm trở nên đáng tin với phụ huynh: mọi tiến bộ
+                đều được chuyển thành tín hiệu dễ đọc, thay vì các con số rời rạc.
+              </p>
+
+              <div class="insight-list">
+                <article class="insight-card">
+                  <h3>Biểu đồ tiến bộ mềm mại, dễ hiểu</h3>
+                  <p>Hiển thị trạng thái theo từng kỹ năng với màu sắc tích cực, không áp lực.</p>
+                </article>
+                <article class="insight-card">
+                  <h3>Nhận xét ngắn gọn, có hướng dẫn tiếp theo</h3>
+                  <p>Phụ huynh biết nên khuyến khích con ở trò chơi nào trong tuần kế tiếp.</p>
+                </article>
+                <article class="insight-card">
+                  <h3>Theo dõi chung cho cả hành trình</h3>
+                  <p>Thang đo 5 cấp độ giúp nhìn được xu hướng phát triển dài hơn, không chỉ từng buổi chơi.</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="parent-board reveal">
+              <article class="board-card">
+                <div class="board-header">
+                  <div>
+                    <span class="board-tag">Progress snapshot</span>
+                    <h3>Tuần 12</h3>
+                  </div>
+                  <span class="badge-soft blue">4 hoạt động hoàn thành</span>
+                </div>
+
+                <div class="progress-group">
+                  <div class="progress-row">
+                    <span>Đặt câu hỏi</span>
+                    <div class="progress-bar"><i style="width: 68%"></i></div>
+                  </div>
+                  <div class="progress-row">
+                    <span>So sánh thông tin</span>
+                    <div class="progress-bar"><i style="width: 81%"></i></div>
+                  </div>
+                  <div class="progress-row">
+                    <span>Giải thích lý do</span>
+                    <div class="progress-bar"><i style="width: 74%"></i></div>
+                  </div>
+                </div>
+
+                <div class="parent-summary">
+                  <article>
+                    <span>Mức hiện tại</span>
+                    <strong>Cấp độ 4</strong>
+                  </article>
+                  <article>
+                    <span>Điểm nổi bật</span>
+                    <strong>So sánh tốt hơn</strong>
+                  </article>
+                  <article>
+                    <span>Gợi ý tiếp theo</span>
+                    <strong>Chơi nhóm lập luận</strong>
+                  </article>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section journey-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Hành trình sử dụng</p>
+            <h2>Đơn giản để bắt đầu, đủ sâu để gắn bó lâu dài.</h2>
+          </div>
+
+          <div class="journey-grid">
+            <article class="journey-card reveal">
+              <span>01</span>
+              <h3>Trẻ vào chơi</h3>
+              <p>Chọn nhiệm vụ phù hợp với cấp độ hiện tại và hoàn thành trong vài phút.</p>
+            </article>
+            <article class="journey-card reveal">
+              <span>02</span>
+              <h3>Hệ thống phản hồi</h3>
+              <p>Ứng dụng thưởng điểm, mở khóa tiến trình và cho biết kỹ năng vừa được luyện.</p>
+            </article>
+            <article class="journey-card reveal">
+              <span>03</span>
+              <h3>Phụ huynh theo dõi</h3>
+              <p>Dashboard tóm tắt kết quả, hiển thị mức tiến bộ và gợi ý bước tiếp theo.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="cta">
+          <div class="cta-card">
+            <div class="cta-copy">
+              <p class="eyebrow">Concept direction</p>
+              <h2>Giao diện mới đã được đổi đúng tinh thần thiếu nhi.</h2>
+              <p>
+                Màu sắc vui hơn, khối bo tròn hơn, nội dung viết lại đúng sản phẩm giáo dục
+                cho trẻ và phần phụ huynh được đưa lên thành một giá trị cốt lõi.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <a class="solid-button large" href="#top">Xem lại từ đầu</a>
+              <a class="ghost-button large" href="#levels">Xem thang 5 cấp độ</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>FinFin Mind concept landing page for children and parents.</p>
+        <p>&copy; <span id="year"></span> FinFin Mind.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
